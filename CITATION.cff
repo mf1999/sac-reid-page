@@ -6,7 +6,7 @@ version: "1.0"
 date-released: "2026-11-06"
 doi: "10.5281/zenodo.24015510"
 url: "https://mf1999.github.io/sac-reid-page/"
-license: "CC-BY-NC-4.0"
+license: "CC-BY-4.0"
 authors:
   - family-names: "Fabijanić"
     given-names: "Matej"
