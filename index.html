@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Saint Anthony's Channel ReID v1.0: Vessel Re-Identification From a Fixed Camera</title>
-<meta name="description" content="A vessel re-identification dataset: 712 identities and 56,615 crops from one fixed camera over St. Anthony's Channel near Šibenik, Croatia. CC BY 4.0.">
+<title>Saint Anthony's Channel ReID v1.1: Vessel Re-Identification From a Fixed Camera</title>
+<meta name="description" content="A vessel re-identification dataset: 770 identities and 70,131 crops from one fixed camera over St. Anthony's Channel near Šibenik, Croatia. CC BY-NC 4.0.">
+<meta name="tdm-reservation" content="1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Libre+Caslon+Text:ital@1&display=swap" rel="stylesheet">
@@ -46,14 +47,14 @@
       <p class="aff">LABUST (Laboratory for Underwater Systems and Technologies), University of Zagreb, Faculty of Electrical Engineering and Computing (FER)</p>
     </div>
     <div class="side">
-      <p class="meta">Version 1.0, released 2026-11-06 · St. Anthony's Channel, Šibenik, Croatia</p>
+      <p class="meta">Version 1.1, released 2026-12-08 · St. Anthony's Channel, Šibenik, Croatia</p>
       <p class="meta">Made in collaboration with the Martinska Research Station, operated by researchers of the Ruđer Bošković Institute.</p>
     </div>
-    <p class="facts"><b>712</b> identities · <b>56,615</b> crops · <b>12</b> recording days in 2023 · <b>59</b> MOT test sequences</p>
+    <p class="facts"><b>770</b> identities · <b>70,131</b> crops · <b>14</b> recording days in 2023 · <b>84</b> MOT test sequences</p>
     <div class="actions">
       <a class="btn primary" href="#download">Request access on Zenodo</a>
       <a class="btn" href="#citation">Cite</a>
-      <a class="btn" href="#license">CC BY 4.0</a>
+      <a class="btn" href="#license">CC BY-NC 4.0</a>
     </div>
     <div class="logos" role="group" aria-label="Affiliation and funding">
       <a href="https://labust.fer.hr/"><img class="labust" src="assets/logos/labust.png" alt="LABUST, Laboratory for Underwater Systems and Technologies" width="671" height="260"></a>
@@ -83,7 +84,7 @@
   <p>The footage originates from the Martinska Research Station, part of the Ruđer Bošković Institute.</p>
   <ul>
     <li><strong>Train and val:</strong> automatic detection and tracking in the footage, then human review of each identity.</li>
-    <li><strong>Test:</strong> the hand-annotated ground-truth boxes of 59 multi-object tracking sequences of the same camera.</li>
+    <li><strong>Test:</strong> the hand-annotated ground-truth boxes of 84 multi-object tracking sequences of the same camera.</li>
   </ul>
   <p>No identity is in two splits. The layout is the Market-1501 layout. A file name is <code>&lt;pid:6&gt;_c&lt;camid:2&gt;_f&lt;frame:6&gt;[_m&lt;k&gt;].jpg</code>, and <code>crops.csv</code> gives the box, the split, the unit and the recording time of each crop.</p>
 
@@ -103,16 +104,16 @@
       <tbody>
         <tr><td><code>bounding_box_train/</code></td><td>train</td><td class="num">479</td><td class="num">13,798</td></tr>
         <tr><td><code>val_query/</code></td><td>val</td><td class="num">84</td><td class="num">84</td></tr>
-        <tr><td><code>test_query/</code></td><td>test</td><td class="num">149</td><td class="num">149</td></tr>
-        <tr><td><code>bounding_box_test/</code></td><td>val and test galleries</td><td class="num">84 + 149</td><td class="num">3,330 + 39,254</td></tr>
+        <tr><td><code>test_query/</code></td><td>test</td><td class="num">207</td><td class="num">207</td></tr>
+        <tr><td><code>bounding_box_test/</code></td><td>val and test galleries</td><td class="num">84 + 207</td><td class="num">3,330 + 52,712</td></tr>
       </tbody>
-      <tfoot><tr><th scope="row" colspan="2">Total</th><td class="num">712</td><td class="num">56,615</td></tr></tfoot>
+      <tfoot><tr><th scope="row" colspan="2">Total</th><td class="num">770</td><td class="num">70,131</td></tr></tfoot>
     </table>
     <dl class="rec">
       <div><dt>Camera</dt><dd>One fixed camera, 1920×1080, 25 fps</dd></div>
-      <div><dt>Recorded</dt><dd>2023-08-02 to 2023-09-08, on 12 days</dd></div>
+      <div><dt>Recorded</dt><dd>2023-08-02 to 2023-09-08, on 14 days</dd></div>
       <div><dt>Clock</dt><dd>CEST (UTC+02:00), <code>recorded_at</code> within 1 s of the camera overlay</dd></div>
-      <div><dt>Units</dt><dd>557 train, 137 val, 160 test</dd></div>
+      <div><dt>Units</dt><dd>557 train, 137 val, 222 test</dd></div>
       <div><dt>Format</dt><dd>Market-1501 layout, JPEG crops, <code>crops.csv</code></dd></div>
     </dl>
   </div>
@@ -122,18 +123,22 @@
   <h2>Download</h2>
   <p>The dataset is on Zenodo with restricted access. Zenodo sends the files after the author approves the request.</p>
   <ol>
-    <li>Open the Zenodo record: <a href="https://doi.org/10.5281/zenodo.24015510">https://doi.org/10.5281/zenodo.24015510</a></li>
+    <li>Open the Zenodo record: <a href="https://doi.org/10.5281/zenodo.24979736">https://doi.org/10.5281/zenodo.24979736</a></li>
     <li>Select <em>Request access</em> and give your name, your affiliation and the purpose of your research.</li>
-    <li>Accept the CC BY 4.0 license.</li>
+    <li>Accept the CC BY-NC 4.0 license.</li>
   </ol>
-  <p>The archive <code>SaintAnthonysChannelReID_v1.0.zip</code> contains the four image folders, <code>crops.csv</code>, <code>README.md</code>, <code>LICENSE.txt</code>, <code>CITATION.cff</code> and <code>version.json</code>. DOI: <a href="https://doi.org/10.5281/zenodo.24015510">10.5281/zenodo.24015510</a>. Release date: 2026-11-06.</p>
+  <p>The archive <code>SaintAnthonysChannelReID_v1.1.zip</code> contains the four image folders, <code>crops.csv</code>, <code>README.md</code>, <code>LICENSE.txt</code>, <code>CITATION.cff</code> and <code>version.json</code>. DOI: <a href="https://doi.org/10.5281/zenodo.24979736">10.5281/zenodo.24979736</a>. Release date: 2026-12-08.</p>
 </section>
 
 <section id="license" class="sec">
   <h2>License</h2>
-  <p>© 2026 University of Zagreb Faculty of Electrical Engineering and Computing and Ruđer Bošković Institute. Creative Commons Attribution 4.0 International (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
-  <p>You can share and adapt the dataset for any purpose, commercial use included. Give appropriate credit: cite the dataset as below.</p>
-  <p>The footage comes from the Martinska Research Station of the Ruđer Bošković Institute.</p>
+  <p>Copyright (c) 2026 University of Zagreb Faculty of Electrical Engineering and Computing and Ruđer Bošković Institute.</p>
+  <p>Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0): <a href="https://creativecommons.org/licenses/by-nc/4.0/">https://creativecommons.org/licenses/by-nc/4.0/</a></p>
+  <p>You can share and adapt the dataset for non-commercial purposes, with appropriate credit.</p>
+  <p>The rightholders consider the training or fine-tuning of machine learning models for commercial products or services a commercial use under this license.</p>
+  <p>The rightholders reserve text and data mining under Article 4(3) of Directive (EU) 2019/790.</p>
+  <p>For a commercial license, contact <a href="mailto:matej.fabijanic@fer.hr">matej.fabijanic@fer.hr</a>.</p>
+  <p>Version 1.0 of the dataset was released under CC BY 4.0. Copies of version 1.0 keep that license.</p>
 </section>
 
 <section id="citation" class="sec">
@@ -149,21 +154,21 @@
   </div>
   <div class="bib">
     <button type="button" class="btn copy" data-copy="bibtex">Copy BibTeX</button>
-<p class="ref" id="apa" data-name="APA" hidden>Fabijanić, M. (2026). <i>Saint Anthony's Channel ReID: Vessel re-identification from a fixed camera</i> (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24015510</p>
-<p class="ref" id="ieee" data-name="IEEE" hidden>M. Fabijanić, “Saint Anthony's Channel ReID: Vessel Re-Identification From a Fixed Camera,” version 1.0, Zenodo, 2026, doi: 10.5281/zenodo.24015510.</p>
-<p class="ref" id="mla" data-name="MLA" hidden>Fabijanić, Matej. <i>Saint Anthony's Channel ReID: Vessel Re-Identification From a Fixed Camera</i>. Version 1.0, Zenodo, 6 Nov. 2026, https://doi.org/10.5281/zenodo.24015510.</p>
-<p class="ref" id="chicago" data-name="Chicago" hidden>Fabijanić, Matej. 2026. <i>Saint Anthony's Channel ReID: Vessel Re-Identification From a Fixed Camera</i>. Version 1.0. Zenodo. https://doi.org/10.5281/zenodo.24015510.</p>
-<p class="ref" id="harvard" data-name="Harvard" hidden>Fabijanić, M. (2026) <i>Saint Anthony's Channel ReID: Vessel Re-Identification From a Fixed Camera</i> (Version 1.0) [Dataset]. Zenodo. Available at: https://doi.org/10.5281/zenodo.24015510.</p>
+<p class="ref" id="apa" data-name="APA" hidden>Fabijanić, M. (2026). <i>Saint Anthony's Channel ReID: Vessel re-identification from a fixed camera</i> (Version 1.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24979736</p>
+<p class="ref" id="ieee" data-name="IEEE" hidden>M. Fabijanić, “Saint Anthony's Channel ReID: Vessel Re-Identification From a Fixed Camera,” version 1.1, Zenodo, 2026, doi: 10.5281/zenodo.24979736.</p>
+<p class="ref" id="mla" data-name="MLA" hidden>Fabijanić, Matej. <i>Saint Anthony's Channel ReID: Vessel Re-Identification From a Fixed Camera</i>. Version 1.1, Zenodo, 8 Dec. 2026, https://doi.org/10.5281/zenodo.24979736.</p>
+<p class="ref" id="chicago" data-name="Chicago" hidden>Fabijanić, Matej. 2026. <i>Saint Anthony's Channel ReID: Vessel Re-Identification From a Fixed Camera</i>. Version 1.1. Zenodo. https://doi.org/10.5281/zenodo.24979736.</p>
+<p class="ref" id="harvard" data-name="Harvard" hidden>Fabijanić, M. (2026) <i>Saint Anthony's Channel ReID: Vessel Re-Identification From a Fixed Camera</i> (Version 1.1) [Dataset]. Zenodo. Available at: https://doi.org/10.5281/zenodo.24979736.</p>
 <pre data-name="BibTeX"><code id="bibtex">@misc{fabijanic2026sacreid,
   author    = {Fabijani{\'c}, Matej},
   title     = {Saint Anthony's Channel {ReID}:
                Vessel Re-Identification From a Fixed Camera},
   year      = {2026},
-  version   = {1.0},
+  version   = {1.1},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.24015510},
+  doi       = {10.5281/zenodo.24979736},
   url       = {https://mf1999.github.io/sac-reid-page/},
-  note      = {Dataset, CC BY 4.0}
+  note      = {Dataset, CC BY-NC 4.0}
 }</code></pre>
   </div>
 </section>
@@ -179,7 +184,7 @@
 
 <section id="funding" class="sec">
   <h2>Funding</h2>
-  <p>This work was supported by the Croatian Science Foundation under the project number HRZZ-DOK-2023-10-6296. The project “Young Researchers' Career Development Project – Training of Doctoral Students” is funded by the European Union – NextGenerationEU, through the National Recovery and Resilience Plan 2021–2026 (NPOO).</p>
+  <p>This work was supported by the Croatian Science Foundation under the project number HRZZ-DOK-2023-10-6296. The project "Young Researchers' Career Development Project – Training of Doctoral Students" is funded by the European Union – NextGenerationEU, through the National Recovery and Resilience Plan 2021–2026 (NPOO).</p>
   <p>Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the Croatian Science Foundation.</p>
 </section>
 
@@ -193,7 +198,7 @@
 </div>
 
 <footer class="foot">
-  <p>Saint Anthony's Channel ReID v1.0 · CC BY 4.0 · Footage: Martinska Research Station, Ruđer Bošković Institute · Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></p>
+  <p>Saint Anthony's Channel ReID v1.1 · CC BY-NC 4.0 · Footage: Martinska Research Station, Ruđer Bošković Institute · Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></p>
 </footer>
 
 </body>

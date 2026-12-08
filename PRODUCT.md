@@ -16,7 +16,7 @@ Re-identification and computer vision researchers. They evaluate whether the dat
 
 ## Product Purpose
 
-The project page of the dataset "Saint Anthony's Channel ReID v1.0". It tells a researcher what the dataset contains, shows real crops, explains the evaluation protocol, and sends the researcher to the restricted Zenodo record. Success: a researcher understands the dataset, requests access, and cites it correctly.
+The project page of the dataset "Saint Anthony's Channel ReID v1.1". It tells a researcher what the dataset contains, shows real crops, explains the evaluation protocol, and sends the researcher to the restricted Zenodo record. Success: a researcher understands the dataset, requests access, and cites it correctly.
 
 ## Positioning
 
@@ -32,16 +32,16 @@ Vessel re-identification from one fixed camera over a narrow channel near Šiben
 
 ## Brand Commitments
 
-- Name: "Saint Anthony's Channel ReID" (Kanal sv. Ante). Version 1.0.
+- Name: "Saint Anthony's Channel ReID" (Kanal sv. Ante). Version 1.1.
 - Author: Matej Fabijanić, University of Zagreb, Faculty of Electrical Engineering and Computing.
 - Footage source: Martinska Research Station, Ruđer Bošković Institute.
-- License: CC BY 4.0. License holders: University of Zagreb Faculty of Electrical Engineering and Computing and Ruđer Bošković Institute.
+- License: CC BY-NC 4.0 (v1.0: CC BY 4.0). License holders: University of Zagreb Faculty of Electrical Engineering and Computing and Ruđer Bošković Institute.
 - Contact: matej.fabijanic@fer.hr (or labust@fer.hr).
 
 ## Evidence on Hand
 
 - Release docs: `~/github/AnalizaDinamicnihScena/SibenikReID/release_docs/` (README.md, LICENSE.txt, CITATION.cff).
-- Crops and `version.json`: `~/github/AnalizaDinamicnihScena/SibenikReID/release/SaintAnthonysChannelReID_v1.0/`.
+- Crops and `version.json`: `~/github/AnalizaDinamicnihScena/SibenikReID/release/SaintAnthonysChannelReID_v1.1/`.
 - No reference results or protocol code on the page yet. Do not invent scores.
 
 ## Product Principles
