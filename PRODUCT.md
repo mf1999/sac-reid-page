@@ -35,7 +35,7 @@ Vessel re-identification from one fixed camera over a narrow channel near Šiben
 - Name: "Saint Anthony's Channel ReID" (Kanal sv. Ante). Version 1.0.
 - Author: Matej Fabijanić, University of Zagreb, Faculty of Electrical Engineering and Computing.
 - Footage source: Martinska Research Station, Ruđer Bošković Institute.
-- License: CC BY 4.0. License holders: University of Zagreb and Ruđer Bošković Institute.
+- License: CC BY 4.0. License holders: University of Zagreb Faculty of Electrical Engineering and Computing and Ruđer Bošković Institute.
 - Contact: matej.fabijanic@fer.hr (or labust@fer.hr).
 
 ## Evidence on Hand
